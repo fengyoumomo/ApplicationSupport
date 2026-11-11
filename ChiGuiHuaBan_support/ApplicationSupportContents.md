@@ -10,7 +10,7 @@
 
 
 
-# 「Draftwright」Technical Support
+# 「Chigdraft」Technical Support
 
 Thank you for using our app!
 

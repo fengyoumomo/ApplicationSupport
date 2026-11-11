@@ -1,4 +1,4 @@
-# 隐私政策 / Privacy Policy — 尺规画板 Draftwright
+# 隐私政策 / Privacy Policy — 尺规画板 Chigdraft
 
 生效日期 / Effective date：2026-10-15
 
@@ -25,7 +25,7 @@ All your data is private. We do not collect any information.
 
 
 
-**Draftwright (the "App")： does not collect, store or transmit any personal information.**
+**Chigdraft (the "App")： does not collect, store or transmit any personal information.**
 
 1. **Doesn't collect any information.** This app doesn't collect any information from anyone.
 2. **No network.** The App works fully offline. It makes no network requests and has no accounts, sign-in, analytics, advertising or third-party SDKs.
