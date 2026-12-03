@@ -1,4 +1,4 @@
-# 隐私政策 / Privacy Policy — 立体直观 Litishape
+# 隐私政策 / Privacy Policy — 立体直观 LtiGraphyi
 
 生效日期 / Effective date：2026-12-05
 
@@ -25,14 +25,14 @@ All your data is private. We do not collect any information.
 
 
 
-**Litishape (the "App")： does not collect, store or transmit any personal information.**
+**LtiGraphyi (the "App")： does not collect, store or transmit any personal information.**
 
 1. **Doesn't collect any information.** This app doesn't collect any information from anyone.
 2. **No network.** The App works fully offline. It makes no network requests and has no accounts, sign-in, analytics, advertising or third-party SDKs.
 3. **Your drawings stay on your device.** Drawings are saved inside the App's sandbox container (visible in the Files app on iPhone and iPad). If you use iCloud Backup or device backups, your drawings are backed up by the system; the App takes no part in that.
 4. **Sharing and export are your decision.** Content leaves the App only when you choose to export, share, AirDrop, save to Files or Photos, or print — and only to the destination you choose.
 5. **Photos permission.**  The App never reads your photo library.
-6. **Imported litishape files** are stored locally and used only within the App; nothing is uploaded.
+6. **Imported ltiGraphyi files** are stored locally and used only within the App; nothing is uploaded.
 7. **Changes.** Updates to this policy ship with App updates and are dated on this page.
 8. **Contact:** 【fengyoumomo@163.com】.
 

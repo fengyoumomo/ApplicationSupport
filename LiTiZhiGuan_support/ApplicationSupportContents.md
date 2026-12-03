@@ -10,7 +10,7 @@
 
 
 
-# 「Litishape」Technical Support
+# 「LtiGraphyi」Technical Support
 
 Thank you for using our app!
 
